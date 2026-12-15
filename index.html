@@ -34,7 +34,7 @@
 <div class="wrap">
   <header>
     <h1><span class="brand">Duebell Skill</span> &mdash; プライバシーポリシー / Privacy Policy</h1>
-    <div class="meta">最終更新日 / Last updated: 2026-11-18 ・ 発行者 / Publisher: <strong>G-Works</strong></div>
+    <div class="meta">最終更新日 / Last updated: 2026-12-15 ・ 発行者 / Publisher: <strong>G-Works</strong></div>
   </header>
 
   <!-- ================= 日本語 ================= -->
@@ -67,9 +67,13 @@
   <p>上記のデータは、本アプリの機能（資格の台帳と一覧表、機械に必要な資格を持つ人数と講習の期限の目安、特別教育・選任の記録と添付ファイルの保管、記録の出力、表示・設定の復元、共有フォルダでのロック）を提供するためだけに使われます。それ以外の目的には使われません。</p>
 
   <h3>3. ネットワーク・オンラインサービス</h3>
-  <p>本アプリはインターネットに接続せずに動作します。テレメトリ・利用解析（アナリティクス）・広告・トラッキング・ユーザーアカウントの仕組みを一切含みません。講習機関への申込みや外部サービスとのデータ連携も行いません。</p>
+  <p>本アプリはインターネットに接続せずに動作します。テレメトリ・利用解析（アナリティクス）・広告・トラッキング・ユーザーアカウントの仕組みを一切含みません。講習機関への申込みや外部サービスとのデータ連携も行いません（AI アシスタントとの連携は 3b. のとおりです）。</p>
   <p>Microsoft Store 版では、試用期間とライセンスの確認、および購入を Windows と Microsoft Store の仕組みを通じて行います。これに伴う情報の取り扱いは <a href="https://privacy.microsoft.com/privacystatement">Microsoft のプライバシーに関する声明</a>に従います。</p>
-  <p>［ヘルプ］＞［Duebell シリーズのアプリ］から姉妹アプリを選んだときは、そのアプリの Microsoft Store のページを Microsoft Store アプリ（開けないときは既定のブラウザー）で開きます。ページのアドレスには、本アプリから開いたことを示す目印（<code>cid=skillapp</code>）が付き、開発者は Microsoft の集計でその回数だけを知ることができます（個人を特定する情報は含まれません）。［ヘルプ］＞［G-Works のサイト（シリーズのアプリの一覧）］を選んだときは、開発者の製品サイト（<code>https://gworks-site.g-works-902.workers.dev/</code>）を既定のブラウザーで開きます。どちらも利用者が選んだときだけ開き、本アプリからそのページへ情報を送ることはありません。</p>
+  <p>［ヘルプ］＞［Duebell シリーズのアプリ］から姉妹アプリ（Duebell Equip・Asset・IT・Driver、画面が日本語のときは Hours・Leave・Shift も）を選んだときは、そのアプリの Microsoft Store のページを Microsoft Store アプリ（開けないときは既定のブラウザー）で開きます。ページのアドレスには、本アプリから開いたことを示す目印（<code>cid=skillapp</code>）が付き、開発者は Microsoft の集計でその回数だけを知ることができます（個人を特定する情報は含まれません）。［ヘルプ］＞［G-Works のサイト（シリーズのアプリの一覧）］を選んだときは、開発者の製品サイト（<code>https://gworks-site.g-works-902.workers.dev/</code>）を既定のブラウザーで開きます。どちらも利用者が選んだときだけ開き、本アプリからそのページへ情報を送ることはありません。</p>
+
+  <h3>3b. AI 連携（MCP）</h3>
+  <p>本アプリには、AI アシスタント（Claude Desktop など）から台帳を読むための補助プログラム（duebell-skill-mcp.exe）が含まれます。このプログラムは、利用者が自分で AI アシスタントに登録したときだけ、その AI アシスタントによって同じパソコンの中で起動されます。このプログラム自身はインターネットに接続せず、G-Works を含む外部に何も送信しません。</p>
+  <p>このプログラムは、本アプリのデータベース（利用者が引数で指定したもの、または本アプリが最後に開いたもの）を<strong>読み取り専用で</strong>開き、AI アシスタントの問い合わせに応じて、人と資格・資格テンプレート・機械と運転できる人数・講習の期限・要対応・この人が辞めたらの計算の内容を、同じパソコンの中でその AI アシスタントに返します（台帳を書き換えることはなく、編集のロックも取りません）。利用者が AI アシスタントを通じて頼んだときだけ、印刷用 HTML を本アプリの書き出しのフォルダ（<code>ドキュメント\DuebellSkill</code> の下）に書き出します（同じ名前のファイルは上書きしません）。そのため、AI アシスタントへ返す結果には、社員の氏名・社員番号・部署・拠点・資格・取得日・修了証番号・講習の日付と期限・受講予定・作業主任者の選任が含まれることがあります。<strong>AI アシスタントは、利用者とのやり取りや受け取った結果をその提供元（Claude の場合は Anthropic）のサーバーへ送ることがあり、その情報はその提供元の定めに従って扱われます。</strong>G-Works はその情報を受け取りません。社員の情報を AI アシスタントに渡すかどうかは、利用者（会社）の判断によります。</p>
 
   <h3>4. 第三者への提供</h3>
   <p>本アプリはデータを収集しないため、いかなるデータも第三者へ販売・提供・開示しません。</p>
@@ -125,9 +129,13 @@
   <p>The data is used only to provide the App's functionality (keeping the qualification ledger and matrix, counting who can run each machine and estimating course deadlines, keeping training and appointment records and attachments, exporting records, restoring the display and settings, and locking a shared database). It is not used for any other purpose.</p>
 
   <h3>3. Network and online services</h3>
-  <p>The App works without an internet connection. It contains no telemetry, analytics, advertising, tracking or user accounts. It does not book courses and exchanges no data with outside services.</p>
+  <p>The App works without an internet connection. It contains no telemetry, analytics, advertising, tracking or user accounts. It does not book courses and exchanges no data with outside services (for AI assistants, see 3b).</p>
   <p>In the Microsoft Store version, the trial period, the licence check and purchases are handled by Windows and the Microsoft Store; the <a href="https://privacy.microsoft.com/privacystatement">Microsoft Privacy Statement</a> applies.</p>
-  <p>When you choose one of our other apps under [Help] &gt; [Duebell series apps], the App opens its Microsoft Store page in the Microsoft Store app (or in your default browser if the Store app cannot be opened). The page address carries a tag showing that it was opened from the App (<code>cid=skillapp</code>), so the developer can see in Microsoft's statistics how many times this happened, and nothing that identifies you. When you choose [Help] &gt; [G-Works website], the App opens the developer's product website (<code>https://gworks-site.g-works-902.workers.dev/</code>) in your default browser. Both open only when you choose them, and the App sends no information to these pages.</p>
+  <p>When you choose one of our other apps under [Help] &gt; [Duebell series apps] (Duebell Equip, Asset, IT and Driver; with the Japanese screen also Hours, Leave and Shift), the App opens its Microsoft Store page in the Microsoft Store app (or in your default browser if the Store app cannot be opened). The page address carries a tag showing that it was opened from the App (<code>cid=skillapp</code>), so the developer can see in Microsoft's statistics how many times this happened, and nothing that identifies you. When you choose [Help] &gt; [G-Works website], the App opens the developer's product website (<code>https://gworks-site.g-works-902.workers.dev/</code>) in your default browser. Both open only when you choose them, and the App sends no information to these pages.</p>
+
+  <h3>3b. AI connection (MCP)</h3>
+  <p>The App includes a helper program (duebell-skill-mcp.exe) that lets AI assistants such as Claude Desktop read the ledger. It runs only when you register it in an AI assistant yourself, started by that assistant on the same PC. The helper itself does not connect to the internet and sends nothing to anyone, G-Works included.</p>
+  <p>The helper opens the App's database (the one given in its arguments, or the one the App opened last) <strong>read-only</strong> and, when the AI assistant asks, returns people and their qualifications, the qualification templates, machines and how many people can run them, course deadlines, items needing attention and the "if they left" calculation to that assistant on the same PC (it never changes the ledger and never takes the edit lock). Only when you ask through the AI assistant, it writes printable HTML into the App's export folder (under <code>Documents\DuebellSkill</code>; an existing file is never overwritten). The results returned to the AI assistant may therefore include employees' names, employee numbers, departments, sites, qualifications, acquisition dates, certificate numbers, course dates and deadlines, planned courses and appointed chiefs. <strong>The AI assistant may send your conversation and the results it receives to its provider's servers (Anthropic for Claude), where they are handled under that provider's terms.</strong> G-Works receives none of it. Whether to give employee information to an AI assistant is your (your company's) decision.</p>
 
   <h3>4. Sharing with third parties</h3>
   <p>Because the App does not collect data, it does not sell, share or disclose any data to third parties.</p>
